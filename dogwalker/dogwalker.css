@@ -146,6 +146,22 @@ blockquote { margin:20px 0 0; padding-left:15px; border-left:2px solid #be9778; 
 .exploration-images img { display:block; width:auto; height:auto; max-width:100%; max-height:min(115px,20vh); margin-inline:auto; }
 .exploration-images a img { max-height:min(230px,40vh); }
 .exploration-images figcaption,.phone-overview figcaption { margin-top:8px; }
-.phone-overview { margin:32px 0 0; }
-.phone-overview img { display:block; width:auto; height:auto; max-width:min(100%,840px); max-height:70vh; margin-inline:auto; }
+.phone-overview {
+  margin:32px 0 0;
+  min-height:calc(100vh - var(--header-height));
+  min-height:calc(100svh - var(--header-height));
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  align-content:center;
+  justify-items:center;
+}
+.phone-overview img {
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:calc(100vh - var(--header-height) - 4rem);
+  max-height:calc(100svh - var(--header-height) - 4rem);
+  object-fit:contain;
+}
+.phone-overview figcaption { text-align:center; }
 @media(max-width:600px) { .exploration-images { grid-template-columns:minmax(0,1fr); } }
