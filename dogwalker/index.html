@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aimee Li’s DogWalker case study. Designing an iPhone and Apple Watch experience for people walking reactive dogs.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>DogWalker — Aimee Li</title>
+  <link rel="icon" href="assets/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="dogwalker.css">
+</head>
+<body id="top">
+<header class="site-header">
+      <a class="quiet-link" href="../index.html#about">Info</a>
+      <a class="wordmark" href="../index.html#home" aria-label="Aimee Li home"><span class="letter">A</span><span class="letter">i</span><span class="letter">m</span><span class="letter">e</span><span class="letter">e</span><span class="letter space"> </span><span class="letter">L</span><span class="letter">i</span></a>
+      <a class="quiet-link" href="../index.html#work">Work</a>
+    </header>
+<main>
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="label">Interaction design · Fall 2026</span>
+      <h1><img class="project-wordmark" src="assets/wordmark.png" alt="DogWalker"></h1>
+      <p class="deck">Less screen time.<br><em>More attention to your dog.</em></p>
+      <p>A companion for people walking reactive dogs, on iPhone and Apple Watch.</p>
+    </div>
+    <div class="devices"><img class="hero-phone" src="assets/home.png" alt="DogWalker on iPhone with a suggested neighborhood loop"><img class="hero-watch" src="assets/start.png" alt="Apple Watch prompting the walker to start a walk on their phone"></div>
+  </div>
+  <section class="overview spread"><div><h2>Overview</h2>
+    <dl class="project-credits">
+      <div><dt>Course</dt><dd>Penn · CIS 4120/5120</dd></div>
+      <div><dt>Team</dt><dd>Aimee Li, Mingrui Ye, Julia Zhuo</dd></div>
+      <div><dt>Platforms</dt><dd>iPhone &amp; Apple Watch</dd></div>
+    </dl>
+  </div><div><p>When a dog reacts, what does the walker need right away, and what can wait?</p><h3 class="label">My role</h3><p>I contributed to low- and high-fidelity prototyping, UX/UI design, interface implementation, and prototype testing, focusing on Apple Watch interactions, iPhone route planning, and map usability.</p></div></section>
+  <section class="research">
+    <h2>Problem</h2>
+    <div class="problem-intro"><p>For owners of reactive dogs, a routine walk can quickly become stressful. When another dog appears, the walker has to watch their dog, find room to move, and decide where to go.</p></div>
+    <h3 class="label">What we learned from our research</h3>
+    <dl class="research-findings">
+      <div><dt>Choosing a route</dt><dd>Walkers found it hard to predict which streets would be busy. Avoiding crowds and narrow paths left them with fewer routes to choose from.</dd></div>
+      <div><dt>Staying alert</dt><dd>Walkers worried about running into other dogs, especially dogs off leash. Scanning ahead and deciding when to turn away took attention throughout the walk.</dd></div>
+      <div><dt>Remembering the walk</dt><dd>Afterward, it was hard to recall where a reaction happened or tell whether the dog’s behavior was changing over time.</dd></div>
+    </dl>
+    <p class="research-source">In a separate qualitative study, owners described walking at quieter times and feeling stressed by off-leash dogs and people who misunderstood their dog’s behavior. <a href="https://doi.org/10.1080/08927936.2023.2287314">Read the study ↗</a></p>
+  </section>
+  <section class="process"><header class="spread section-intro"><h2>Solution &amp; Design Process</h2><p>DogWalker connects the iPhone and Apple Watch to support reactive dog owners before, during, and after their walks. The iPhone provides flexible route planning, interactive maps, and post-walk insights. At the same time, the Apple Watch enables quick reaction logging and glanceable navigation, allowing walkers to keep their attention on their dogs and surroundings.</p></header>
+    <figure class="sketches"><figcaption><b>Early sketches</b>We used my sketches as a starting point to explore what belonged on each device. The phone offered space to draw a route, while the watch could show a single turn.</figcaption><img loading="lazy" src="assets/phone-sketch.png" alt="Pencil sketches exploring a dog profile, route drawing, and location markers"><img loading="lazy" src="assets/watch-sketch.png" alt="Five early watch sketches exploring starting a walk, alerts, directions, and triggers"></figure>
+    <article class="contribution">
+      <div><span class="label">Apple Watch · Active walk</span><h3>One tap within reach</h3><p>I brought the main actions onto one screen so a walker could mark a reaction without scrolling. I gave <b>Reacted</b> the largest target and kept <b>Close call</b> within reach for moments when the dog almost reacted.</p></div>
+      <figure class="annotated"><img loading="lazy" src="assets/reacted.png" alt="Active walk watch screen"><figcaption><span>End stays at the top left on both watch screens.</span><span>The circular target marks a reaction immediately.</span><span>The smaller button records a close call.</span></figcaption></figure>
+    </article>
+    <article class="feature" id="reaction">
+      <span class="label">Apple Watch · Reaction flow</span>
+      <header class="spread section-intro flow-intro"><h3>Let the walker decide<br><em>when the moment has passed.</em></h3>
+      <p>I moved directions later in the flow so walkers could lower their wrist after tapping <b>Reacted</b>. They can move away with their dog and decide when they’re ready for the next prompt.</p></header>
+      <div class="before"><b>Before</b> Reacted → Keep walking or Head home → small arrow to move away → Moment passed → choose a trigger or skip → resume walk</div>
+      <div class="label after">After · Redesigned sequence</div>
+      <ol class="flow">
+        <li><div><img loading="lazy" src="assets/reacted.png" alt="Reacted control"></div><b>Mark the reaction</b><small>Tap Reacted to see “Reaction logged.”</small></li>
+        <li><div><img loading="lazy" src="assets/moment-watch.png" alt="Reaction logged, with a Moment passed button"></div><b>Take a pause</b><small>Focus on the dog. Tap Moment passed when ready.</small></li>
+        <li><div><img loading="lazy" src="assets/choice.png" alt="Keep walking and Head home options"></div><b>Choose where to go</b><small>Keep walking or head home.</small></li>
+        <li><div><img loading="lazy" src="assets/trigger.png" alt="Trigger choices with Skip for now"></div><b>Add a detail</b><small>Select a trigger or skip.</small></li>
+        <li><div><img loading="lazy" src="assets/rejoin.png" alt="Go straight. Next, rejoin your route in 510 ft."></div><b>Return to directions</b><small>A larger arrow shows the way, with the next turn below.</small></li>
+      </ol>
+    </article>
+    <article class="contribution reverse"><div><span class="label">Apple Watch · Navigation</span><h3>A turn you can read at a glance</h3><p>I moved directions to a second screen, one swipe from logging. I replaced compass headings with instructions in the walker’s frame of reference.</p></div><figure class="annotated nav-figure"><img loading="lazy" src="assets/turn.png" alt="Large left arrow above Turn left now"><figcaption><span>A large arrow shows the current turn.</span><span>A second line previews what comes next.</span></figcaption></figure></article>
+    <article class="contribution"><div><span class="label">iPhone · Route planning</span><h3>A walk can become a loop</h3><p>I made the start editable and added place search and multiple stops. With <b>Make it a loop</b>, a destination becomes a stop on the way back home.</p><p>I also put <b>Saved routes</b> on Home and added <b>Save route</b> to previews and past walks, so a familiar route is easy to use again.</p></div><figure class="phones"><img loading="lazy" src="assets/planner.png" alt="Plan your walk showing a start, an optional stop, an endpoint, and the Make it a loop switch"><figcaption>Route planner with editable stops and suggested neighborhood loops.</figcaption></figure></article>
+  </section>
+  <section class="spread"><h2>User Feedback</h2><div><p>During user testing, walkers wanted to log a reaction from their wrist so they could keep their attention on their dog. They also wanted to see where difficult moments happened when planning the next walk.</p><blockquote>“When my dog reacts, I need one clear direction immediately. I’d rather answer questions about the trigger after things have calmed down.”</blockquote></div></section>
+  <section class="spread reflection"><h2>Takeaways &amp; Future Work</h2><div><p>This project taught me to design beyond the screen, considering users' physical surroundings, available attention, and interactions across devices. Moving from early prototypes to a functional application also strengthened my understanding of iterative design and technical constraints.</p><p>Moving forward, I would like to test the experience with reactive dog owners in real walking environments, improve personalized route recommendations, and explore how long-term behavioral insights could support future walks.</p></div></section>
+</main>
+<footer class="site-footer"><span>© 2026 Aimee Li</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
